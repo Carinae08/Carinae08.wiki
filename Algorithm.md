@@ -1,1 +1,1 @@
-#Algorithm
+Basic Algorithm
