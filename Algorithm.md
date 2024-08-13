@@ -1,4 +1,4 @@
-#Basic Algorithm
+# Basic Algorithm
 
 <details>
 <summary>수학</summary>
