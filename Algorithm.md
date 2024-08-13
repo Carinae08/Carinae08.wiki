@@ -6,7 +6,7 @@ Basic Algorithm
 <summary>1. 스프라그-그런디</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;스프라그-그런디란?
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;```
+```
 #include <stdio.h>
 #define WIDTH 1920
 #define HEIGHT 1280
