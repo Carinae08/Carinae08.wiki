@@ -1,6 +1,8 @@
 Basic Algorithm
 
+<details>
+<summary>수학</summary>
 
->1.
->2.
+김유담
 
+</details>
