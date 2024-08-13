@@ -7,6 +7,9 @@ Basic Algorithm
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;스프라그-그런디란?
 
 <details>
+
+<summary>코드</summary>
+
 ```
 #include <stdio.h>
 #define WIDTH 1920
